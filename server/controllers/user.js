@@ -39,6 +39,7 @@ export const signin = async (req, res) => {
 export const signup = async (req, res) => {
     const { username, email, password, name, address, phoneNumber, authority } =
         req.body;
+        console.log(req.body, "===req.body===")
     try {
         const oldUser = await UserModal.findOne({ username });
 

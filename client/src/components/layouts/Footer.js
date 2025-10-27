@@ -34,7 +34,7 @@ function Footer() {
                         <ul class="footer__information-list">
                             <li class="footer__information-list-item">
                                 <i class="footer__information-list-item-icon fas fa-envelope"></i>
-                                Mail: travelserviceute@gmail.com
+                                Mail: travelservice@gmail.com
                             </li>
                             <li class="footer__information-list-item">
                                 <i class="footer__information-list-item-icon fas fa-phone-square"></i>

@@ -26,7 +26,7 @@ export const getRooms = async (req, res) => {
         const rooms = await RoomModal.find({ state: "on sale" })
             .limit(limit)
             .skip(startIndex);
-        res.json({
+        res.status(200).json({
             data: rooms,
             currentPage: Number(page),
             totalTours: total,
